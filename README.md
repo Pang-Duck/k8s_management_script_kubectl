@@ -1,0 +1,1 @@
+# k8s_management_script_kubectl
